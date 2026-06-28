@@ -1,0 +1,39 @@
+double a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r;
+
+a = Math.Sqrt(4);
+b = Math.Sin(2 * Math.PI);
+c = Math.Cos(2 * Math.PI);
+d = Math.Pow(2, 2);
+e = Math.Log(Math.E);
+f = Math.Exp(1);
+g = Math.Max(2, Math.Min(3, 4));
+// h = -2.0 (no rint in C#)
+i = Math.Ceiling(-2.5);
+j = Math.Floor(-2.5);
+k = Math.Round(-2.5f);
+l = Math.Round(-2.5);
+// m = 2.0 (no rint in C#)
+n = Math.Ceiling(2.5);
+o = Math.Floor(2.5);
+p = Math.Round(2.5f);
+q = Math.Round(2.5);
+r = Math.Round(Math.Abs(-2.5));
+
+Console.WriteLine("a = " + a);
+Console.WriteLine($"b = {b:F2}"); // AI
+Console.WriteLine("c = " + c);
+Console.WriteLine("d = " + d);
+Console.WriteLine("e = " + e);
+Console.WriteLine("f = " + f);
+Console.WriteLine("g = " + g);
+// h = -2.0 (no rint in C#)
+Console.WriteLine("i = " + i);
+Console.WriteLine("j = " + j);
+Console.WriteLine("k = " + k);
+Console.WriteLine("l = " + l);
+// m = 2.0 (no rint in C#)
+Console.WriteLine("n = " + n);
+Console.WriteLine("o = " + o);
+Console.WriteLine("p = " + p);
+Console.WriteLine("q = " + q);
+Console.WriteLine("r = " + r);

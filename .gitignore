@@ -1,0 +1,9 @@
+# Binaries and object files
+*.exe
+*.o
+*.out
+
+# C# / .NET build artifacts
+bin/
+obj/
+.vs/
