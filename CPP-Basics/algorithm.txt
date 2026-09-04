@@ -1,0 +1,33 @@
+<algorithm> library
+
+func()                  what it does                                                                         parameters                               return
+
+all_of()                checks if all elements in a data range match a condition                             an iterator + func_condition             bool
+any_of()                checks if any element in a data range march a condition                              an iterator + func_condition             bool
+binary_search()         finding a value in a data range with binary search (data must be sorted)             an iterator + a value                    bool
+copy()                  copies the data from a data range to another                                         an iterator + a begin of iterator        it
+count()                 counts the times of the appearance of a certain value                                an iterator + a value                    int
+count_if()              counts the times of the elements in the data range matching the condition            an iterator + func_condition             int
+fill()                  fills a data range with a certain value                                              an iterator + a value                    -
+find()                  finds the first element in the data range with the given value                       an iterator + a value                    it
+find_first_of()         finds the first element in the data range with one of the given values               2 iterators                              it
+for_each()              a way u can implement a foreach loop                                                 an iterator + a func                     func
+includes()              checks if a data range includes a whole other data range                             2 iterators                              bool
+is_permutation()        checks if two data ranges have the same elements but in a different order            an iterator + a begin of iterator        bool
+is_sorted()             checks if a data range is sorted                                                     an iterator                              bool
+is_sorted_until()       gives an iterator pointing at the first element that is not sorted                   an iterator                              it
+max_element()           gets the highest value in a data range                                               an iterator                              it
+merge()                 merges two data ranges into one new data range                                       2 iterators + a begin of iterator        it
+min_element()           gets the lowest value in a data range                                                an iterator                              it
+none_of()               checks if the values in the data range doesn't match a condition                     an iterator + func_condition             bool
+random_shuffle()        randomly rearranges a data range                                                     an iterator                              -
+replace()               replaces all the occurrences of a value in a data range with another value           an iterator + 2 values                   -
+replace_copy()          it does as the replace func but in returns a new data range with the new changes     2 iterators + iterator begin + 2 values  it
+replace_copy_if()       it returns a new date range with all the condition-matching elements replaced        an iterator + itbegin func_cond + value  it
+replace_if()            replaces all the condition-matching elements in a data range                         an iterator + func_cond + value          -
+reverse()               reverses the order of elements in a data range                                       an iterator                              -
+reverse_copy()          creates a copy of a data range with the elements in reverse order                    an iterator + itbegin                    it
+search()                finds a specific sequence of elements in a data range                                2 iterators                              it
+sort()                  sorts the values in a data range                                                     an iterator                              -
+swap()                  swaps the value of two variables                                                     2 variables                              -
+swap_ranges()           swaps the values of two data ranges with the same size                               an iterator + itbegin                    it

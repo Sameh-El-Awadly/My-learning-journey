@@ -1,23 +1,17 @@
 #include <iostream>
-#include <string>
+#include <algorithm>
+#include <vector>
+#include <cmath>
+#include <numeric>
 
 using namespace std;
 
-struct student
-{
-    string name;
-    int age;
-    char grade;
-};
-
 int main (){
-  student Sameh;
-  
-  Sameh.name  = "Sameh";
-  Sameh.age   = 18;
-  Sameh.grade = 'B';
+  int caseNum, arrLen;
+  cin >> caseNum >> arrLen;
+  int arr[arrLen];
+  for (int &x : arr)cin >> x;
 
-  cout << Sameh.name << " " << Sameh.age << " " << Sameh.grade << endl;
-    
+  sort(arr, arr + arrLen);
+  cout << gcd(arr[0], arr[arrLen -1])*10000 / (arr[0] ^ arr[arrLen -1]) << '\n';
 }
-

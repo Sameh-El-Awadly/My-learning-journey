@@ -1,0 +1,14 @@
+#include <iostream>
+
+using namespace std;
+
+int main () {
+    long long l1, r1, l2, r2;
+    cin >> l1 >> r1 >> l2 >> r2;
+
+    long long start = (l1 > l2) ? l1 : l2;
+    long long end   = (r1 < r2) ? r1 : r2;
+
+    if (start <= end) cout << start << " " << end << endl;
+    else cout << "-1\n";
+}

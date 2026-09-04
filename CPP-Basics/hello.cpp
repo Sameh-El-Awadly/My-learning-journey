@@ -5,7 +5,8 @@ using namespace std;
 
 int main () {
     string S;
+    cout << "what is ur name\n";
     cin >> S;
 
-    cout << "Hello, " << S << endl;
+    cout << "hello, " << S << endl;
 }

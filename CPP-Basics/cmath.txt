@@ -1,0 +1,20 @@
+<cmath> library
+
+func()        what it does                                        how many parameters
+
+abs()         the absolute value                                  1
+ceil()        round up to the nearest int                         1
+sin()         gets the sin of what u give it                      1
+cos()         gets the cos of what u give it                      1
+tan()         gets the tan of what u give it                      1
+floor()       rounds down to the nearest int                      1
+log()         gets the log of base e                              1
+log10()       gets the log of base 10                             1
+log2()        gets the log of base 2                              1
+nan()         checks if the number is real                        1
+nearbyint()   rounds to a nearby int                              1
+pow()         gets the first number power the second number       2
+remainder()   gets the remainder of the FirstNum / SecondNum      2
+rint()        rounds to a nearby int                              1
+round()       rounds to the nearest int                           1
+sqrt()        gets the square root of the number                  1
